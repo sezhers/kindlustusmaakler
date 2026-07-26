@@ -1,0 +1,109 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE } from '../consts';
+---
+
+<!DOCTYPE html>
+<html lang="et">
+	<head>
+		<BaseHead 
+			title={`Kindlustusmaaklerid Eestis - ${SITE_TITLE}`} 
+			description="Ülevaade Eestis tegutsevatest suurematest kindlustusmaakleritest ja korduma kippuvad küsimused." 
+		/>
+		<style>
+			.broker-card {
+				border: 1px solid var(--gray-light);
+				border-left: 4px solid var(--accent);
+				background: #fff;
+				padding: 1.2rem;
+				margin-bottom: 1rem;
+				border-radius: 4px;
+				box-shadow: var(--box-shadow);
+			}
+			.broker-card h3 {
+				margin: 0 0 0.5rem 0;
+				color: var(--accent-dark);
+			}
+			.faq-section {
+				margin-top: 3rem;
+			}
+			.faq-item {
+				margin-bottom: 1.5rem;
+			}
+			.faq-item h3 {
+				margin-bottom: 0.5rem;
+				color: var(--accent-dark);
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>Kindlustusmaaklerid Eestis</h1>
+			<p>
+				Kindlustusmaakler on sõltumatu ekspert, kes esindab kliendi (mitte kindlustusseltsi) huve. Maakleri ülesanne on võrrelda turul olevaid pakkumisi, aidata valida sobivaim leping ning pakkuda tuge kahjujuhtumi korral.
+			</p>
+
+			<h2>Eesti tuntumad ja suuremad kindlustusmaaklerid</h2>
+			<p>Eestis tegutseb mitmeid tunnustatud maaklerifirmasid, kes teenindavad nii era- kui ka ärikliente:</p>
+
+			<div class="broker-card">
+				<h3>IIZI Kindlustusmaakler AS</h3>
+				<p>Eesti suurim ja tuntud kindlustusmaakler, millel on ulatuslik veebikeskkond eri seltside pakkumiste kiireks võrdlemiseks ja ostmiseks.</p>
+			</div>
+
+			<div class="broker-card">
+				<h3>SmartIns Kindlustusmaakler OÜ</h3>
+				<p>Kaasaegseid e-lahendusi pakkuv maakler, kes on spetsialiseerunud nii tavapärastele sõiduki- ja varakindlustustele kui ka spetsiifilistele äriühingute riskidele.</p>
+			</div>
+
+			<div class="broker-card">
+				<h3>Vagner Kindlustusmaakler AS</h3>
+				<p>Pikaajalise kogemusega maaklerettevõte, mis pakub personaalset nõustamist ja lahendusi nii eraisikutele kui ka suurematele ettevõtetele.</p>
+			</div>
+
+			<div class="broker-card">
+				<h3>Marsh / Aon / Riskpoint</h3>
+				<p>Rahvusvahelised kindlustusmaaklerid, mis tegelevad voogudega peamiselt äriklientide, spetsiifiliste tööstusriskide ning erilahenduste vahendamisega.</p>
+			</div>
+
+			<hr />
+
+			<!-- KKK sektsioon -->
+			<section class="faq-section">
+				<h2>Korduma kippuvad küsimused kindlustusmaaklerite kohta</h2>
+
+				<div class="faq-item">
+					<h3>Miks kasutada maaklerit selle asemel, et otse seltsist osta?</h3>
+					<p>
+						Maakler võrdleb ühe päringuga mitme seltsi pakkumisi, säästes sinu aega. Samuti oskab maakler tähelepanu juhtida tingimustele ja välistustele, mis võivad tavakasutajale märkamatuks jääda.
+					</p>
+				</div>
+
+				<div class="faq-item">
+					<h3>Kas maakleri teenus maksab kliendile lisaraha?</h3>
+					<p>
+						Enamasti sisaldub maakleri tasu juba pakkumise lõpphinnas (maakler saab vahendustasu kindlustusseltsilt) või lepitakse tasu kokku läbipaistvalt. Sageli on maakleri kaudu saadud hind samaväärne või isegi soodsam kui otse seltsist ostes.
+					</p>
+				</div>
+
+				<div class="faq-item">
+					<h3>Kes vastutab, kui maakler annab valat nõu?</h3>
+					<p>
+						Kindlustusmaakleritel on seaduse järgi kohustus omada **kutsealast vastutuskindlustust**. See tähendab, et kui maakleri nõustamisvea tõttu tekib kliendile rahaline kahju, hüvitatakse see vastutuskindlustuse kaudu.
+					</p>
+				</div>
+
+				<div class="faq-item">
+					<h3>Kust kontrollida, kas maakleril on tegutsemisõigus?</h3>
+					<p>
+						Kõik litsentseeritud ja nõuetele vastavad kindlustusmaaklerid on kantud ametlikku riiklikku registrisse. Täielikku nimekirja saad vaadata <a href="https://www.fi.ee/et/kindlustus/kindlustusvahendajad/kindlustus/kindlustusvahendajad/kindlustusmaaklerid/kindlustusmaaklerid" target="_blank" rel="noopener noreferrer">Finantsinspektsiooni maaklerite registrist</a>.
+					</p>
+				</div>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>

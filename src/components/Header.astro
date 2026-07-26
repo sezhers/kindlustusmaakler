@@ -9,9 +9,10 @@ import HeaderLink from './HeaderLink.astro';
 		<div class="internal-links">
 			<HeaderLink href="/">Avaleht</HeaderLink>
 			<HeaderLink href="/artiklid">Artiklid</HeaderLink>
+			<HeaderLink href="/kindlustusandjad">Kindlustusandjad</HeaderLink>
+			<HeaderLink href="/kindlustusmaaklerid">Kindlustusmaaklerid</HeaderLink>
 			<HeaderLink href="/meist">Meist</HeaderLink>
 		</div>
-		<!-- See hoiab parema poole tasakaalus, et lingid jääksid täpselt keskele -->
 		<div class="header-spacer"></div>
 	</nav>
 </header>
@@ -35,21 +36,23 @@ import HeaderLink from './HeaderLink.astro';
 	.internal-links {
 		justify-self: center;
 		display: flex;
+		gap: 0.2rem;
 	}
 	.header-spacer {
 		justify-self: end;
 	}
 	nav a {
-		padding: 1em 0.8em;
+		padding: 1em 0.6em;
 		color: var(--black);
 		border-bottom: 4px solid transparent;
 		text-decoration: none;
+		font-size: 0.95em;
 	}
 	nav a.active {
 		text-decoration: none;
 		border-bottom-color: var(--accent);
 	}
-	@media (max-width: 600px) {
+	@media (max-width: 768px) {
 		nav {
 			display: flex;
 			flex-direction: column;
@@ -57,6 +60,10 @@ import HeaderLink from './HeaderLink.astro';
 		}
 		.site-logo {
 			margin-bottom: 0.3em;
+		}
+		.internal-links {
+			flex-wrap: wrap;
+			justify-content: center;
 		}
 		.header-spacer {
 			display: none;

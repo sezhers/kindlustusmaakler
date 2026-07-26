@@ -1,0 +1,124 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE } from '../consts';
+---
+
+<!DOCTYPE html>
+<html lang="et">
+	<head>
+		<BaseHead 
+			title={`Kindlustusandjad Eestis - ${SITE_TITLE}`} 
+			description="Ülevaade Eestis tegutsevatest peamistest kindlustusseltsidest ja nende eripäradest." 
+		/>
+		<style>
+			.recommended-box {
+				background: #f0f7ff;
+				border: 2px solid var(--accent);
+				border-radius: 8px;
+				padding: 1.5rem;
+				margin: 2rem 0;
+			}
+			.recommended-badge {
+				background: var(--accent);
+				color: white;
+				padding: 0.3rem 0.8rem;
+				font-size: 0.85rem;
+				font-weight: bold;
+				border-radius: 4px;
+				display: inline-block;
+				margin-bottom: 0.5rem;
+			}
+			.btn-link {
+				display: inline-block;
+				background: var(--accent);
+				color: white;
+				padding: 0.6rem 1.2rem;
+				border-radius: 4px;
+				text-decoration: none;
+				font-weight: bold;
+				margin-top: 0.8rem;
+			}
+			.btn-link:hover {
+				background: var(--accent-dark);
+			}
+			.faq-section {
+				margin-top: 3rem;
+			}
+			.faq-item {
+				margin-bottom: 1.5rem;
+			}
+			.faq-item h3 {
+				margin-bottom: 0.5rem;
+				color: var(--accent-dark);
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>Kindlustusandjad Eestis</h1>
+			<p>
+				Eesti kindlustusturg on hästi reguleeritud ja siin tegutseb mitmeid usaldusväärseid kohalikke ning rahvusvahelisi kindlustusseltse. Kindlustusandja ehk kindlustusselts on ettevõte, kes võtab endale lepinguga riski ning hüvitab kahjujuhtumi korral tekitatud kahju.
+			</p>
+
+			<!-- Oma soovitus: If Kindlustus -->
+			<div class="recommended-box">
+				<span class="recommended-badge">Meie soovitus</span>
+				<h2>If Kindlustus – Täielikult digitaalne ja mugav</h2>
+				<p>
+					Meie sõltumatu hinnangu kohaselt paistab <strong>If Kindlustus</strong> silma suurepärase digitaalse kasutajakogemuse ja kiire kahjukäsitlusega.
+				</p>
+				<ul>
+					<li><strong>24/7 Klienditugi:</strong> Abi ja nõustamine on kättesaadav ööpäevaringselt.</li>
+					<li><strong>Mobiiliäpp:</strong> Äärmiselt mugav keskkond, kus saad poliise hallata, kahjudest teavitada ja fotod otse sündmuskohalt teele saata.</li>
+					<li><strong>Kiire kahjukäsitlus:</strong> Suur osa lihtsamatest kahjuteadetest saab otsuse loetud tundide jooksul.</li>
+				</ul>
+				<a href="https://www.if.ee" target="_blank" rel="noopener noreferrer" class="btn-link">
+					Külasta If Kindlustuse kodulehte &rarr;
+				</a>
+			</div>
+
+			<h2>Teised peamised kahjukindlustusandjad Eestis</h2>
+			<p>Lisaks tegutseb Eestis mitmeid teisi tuntud ja litsentseeritud seltsisid:</p>
+			<ul>
+				<li><strong>ERGO Insurance SE:</strong> Üks Baltikumi juhtivaid kindlustusseltse, mis pakub laia valikut era- ja äriklientide lahendusi.</li>
+				<li><strong>Swedbank P&C Insurance AS:</strong> Swedbanki gruppi kuuluv selts, mis on väga populaarne kodulaenu- ja liisinguklientide seas.</li>
+				<li><strong>Seesam (Compensa Tuletõrjekindlustuse AAS):</strong> Tuntud oma põhjalike varakindlustuse ja reisikindlustuse lahenduste poolest.</li>
+				<li><strong>Gjensidige (ADB Gjensidige Eesti filiaal):</strong> Norra päritoluga kindlustuskontsern, mis pakub konkurentsivõimelisi kasko- ja liikluskindlustuse hindu.</li>
+				<li><strong>Salva Kindlustuse AS:</strong> Eesti kapitalil põhinev kindlustusselts, millel on lai esinduste võrk üle terve riigi.</li>
+				<li><strong>LHV Kindlustus AS:</strong> Kiiresti kasvav kodumaine kindlustusselts, mis pakub lihtsaid ja läbipaistvaid lahendusi.</li>
+			</ul>
+
+			<hr />
+
+			<!-- KKK sektsioon -->
+			<section class="faq-section">
+				<h2>Korduma kippuvad küsimused kindlustusandjate kohta</h2>
+
+				<div class="faq-item">
+					<h3>Kuidas teada, kas kindlustusandja on usaldusväärne?</h3>
+					<p>
+						Kõik Eestis tegutsevad kindlustusseltsid peavad omama Finantsinspektsiooni tegevusluba või tegutsema piiriülese teenuse osutajana. See tagab, et seltsil on piisavad finantsreservid kahjude hüvitamiseks.
+					</p>
+				</div>
+
+				<div class="faq-item">
+					<h3>Kas parem on valida odavaim hind või tuntud selts?</h3>
+					<p>
+						Hind on oluline, kuid sama tähtis on lugeda lepingutingimusi (omavastutuse määr, välistused) ja uurida seltsi kahjukäsitluse mainet. Mõni veidi kallim selts pakub oluliselt laiemat kaitset ja kiiremat asjaajamist.
+					</p>
+				</div>
+
+				<div class="faq-item">
+					<h3>Kust leida ametlikku nimekirja kõigist litsentseeritud seltsidest?</h3>
+					<p>
+						Ametliku ja alati ajakohase nimekirja kõigist Eestis tegevusluba omavatest kindlustusandjatest leiad <a href="https://www.fi.ee/et/kindlustus/kindlustusandjad/kindlustus-0/kindlustusandjad" target="_blank" rel="noopener noreferrer">Finantsinspektsiooni veebilehelt</a>.
+					</p>
+				</div>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
