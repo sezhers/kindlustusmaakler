@@ -2,7 +2,7 @@
 title: 'Kodukindlustus: 5 levinumat viga, miks selts võib hüvitamisest keelduda'
 description: 'Loe, millised on sagedasemad komistuskivid kodukindlustuse sõlmimisel ja kuidas tagada reaalne kaitse õnnetuse korral.'
 pubDate: 'Jul 26 2026'
-heroImage: '../../assets/blog-placeholder-2.jpg'
+heroImage: '../../assets/kodukindlustus.png'
 ---
 
 Kodu on enamiku inimeste jaoks elu suurim investeering. Kuigi enamik korteri- ja majaomanikke sõlmib kodukindlustuse (sageli ka kodulaenu nõudel), selgub alles kahjujuhtumi korral, mida leping tegelikult kattis.

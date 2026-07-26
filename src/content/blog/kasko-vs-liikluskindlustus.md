@@ -2,7 +2,7 @@
 title: 'Kasko vs liikluskindlustus: Mis on erinevus ja kumb valida?'
 description: 'Saa teada, millal piisab vaid kohustuslikust liikluskindlustusest ja millal on kasko hädavajalik.'
 pubDate: 'Jul 26 2026'
-heroImage: '../../assets/blog-placeholder-1.jpg'
+heroImage: '../../assets/kasko-vs-liikluskindlustus.png'
 ---
 
 Auto ostmisel või omamisel puutuvad kõik juhid kokku kahe mõistega: **liikluskindlustus** ja **kaskokindlustus**. Kuigi mõlemad on seotud sõidukitega, katavad need täiesti erinevaid riske.

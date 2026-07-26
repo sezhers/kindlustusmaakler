@@ -2,7 +2,7 @@
 title: 'Reisikindlustus: Millal valida reisitõrge ja mida panna tähele?'
 description: 'Põhjalik juhend: meditsiiniabi, reisitõrge ja pagasikindlustus. Kuidas valida õige kaitse oma järgmiseks puhkuseks?'
 pubDate: 'Jul 26 2026'
-heroImage: '../../assets/blog-placeholder-3.jpg'
+heroImage: '../../assets/reisikindlustus.png'
 ---
 
 Puhkuse või ärireisi planeerimisel on reisikindlustus viimane asi, millele soovitakse raha kulutada. Samas on tervisemured või lennugraafiku muutused välismaal ühed kalleimad ootamatused, millega retsija kokku puutuda saab.

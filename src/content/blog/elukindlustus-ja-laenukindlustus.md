@@ -2,7 +2,7 @@
 title: 'Elukindlustus ja laenukindlustus: Kuidas tagada perele turvatunne?'
 description: 'Miks ja millal tasub sõlmida elukindlustus? Kuidas arvutada õige kindlustussumma ja mis vahe on laenukindlustusel?'
 pubDate: 'Jul 26 2026'
-heroImage: '../../assets/blog-placeholder-4.jpg'
+heroImage: '../../assets/elukindlustus-vs-laenukindlustus.png'
 ---
 
 Elukindlustus on teema, millele keegi ei meeldi igapäevaselt mõelda, kuid see on finantsplaneerimise üks olulisemaid alustalasid – eriti siis, kui sul on ülalpeetavad või võetud pikaajaline kodulaen.
