@@ -26,7 +26,7 @@ Elukindlustus ei ole vajalik kõigile. Kui oled vallaline, sul pole laene ega ü
 ## Kuidas arvutada õiget elukindlustussummat?
 Lihtne rusikareegel elukindlustussumma määramiseks on:
 
-$$\text{Kindlustussumma} = \text{Olemasolevad laenud} + (2 \times \text{Pere aastane sissetulek})$$
+> **Soovitatav summaar = Olemasolevad laenud + (2 × Pere aastane sissetulek)**
 
 Tänu sellele suudab pere leivaise kaotuse korral säilitada oma senise elustandardi ja tasuda igapäevaseid kulusid vähemalt 1–2 aasta jooksul, ilma et peaks tormakalt kodu müüma.
 
