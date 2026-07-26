@@ -6,7 +6,7 @@ import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 import { getCollection } from 'astro:content';
 import FormattedDate from '../components/FormattedDate.astro';
 
-// Sorteerime artiklid kuupäeva järgi (uuemad eespool) ja võtame näiteks 4 viimast
+// Sorteerime artiklid kuupäeva järgi (uuemad eespool) ja võtame 4 viimast
 const posts = (await getCollection('blog'))
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
 	.slice(0, 4);
@@ -49,33 +49,51 @@ const posts = (await getCollection('blog'))
 				font-size: 0.85rem;
 				color: rgb(var(--gray));
 			}
+			.info-box {
+				background-color: var(--gray-light);
+				border-left: 4px solid var(--accent);
+				padding: 1rem 1.2rem;
+				margin: 1.5rem 0;
+				border-radius: 0 8px 8px 0;
+			}
 		</style>
 	</head>
 	<body>
 		<Header />
 		<main>
-			<h1>Kes ja mis on kindlustusmaakler?</h1>
+			<h1>Sõltumatu info ja juhendid kindlustuse maailmas</h1>
 			<p>
-				Tere tulemast portaali <strong>Kindlustusmaakler.ee</strong>! Meie eesmärk on aidata sul mõista kindlustusmaailma ning leida oma varale, tervisele ja ärile parimad kaitsetingimused ilma üle maksmata.
+				Tere tulemast portaali <strong>Kindlustusmaakler.ee</strong>! Meie eesmärk on aidata sul mõista kindlustuse peent kirja, võrrelda eri lahendusi ning leida oma varale, tervisele ja autole parim kaitse ilma üle maksmata.
 			</p>
-			
-			<h2>Mille poolest erineb kindlustusmaakler kindlustusagendist?</h2>
-			<p>
-				See on üks sagedasemaid küsimusi. Lühike vastus on: <strong>maakler esindab SINU (kliendi) huve</strong>, samas kui agent esindab konkreetset kindlustusseltsi.
-			</p>
-			<ul>
-				<li><strong>Kindlustusagent:</strong> Töötab ühe spetsiifilise seltsi kasuks ja müüb ainult nende tooteid.</li>
-				<li><strong>Kindlustusmaakler:</strong> On sõltumatu ekspert, kes võrdleb turul olevate eri seltside pakkumisi ja aitab sul valida kõige soodsama ning paremate tingimustega poliisi.</li>
-			</ul>
-
-			<h2>Miks kasutada kindlustusmaakleri abi?</h2>
-			<ol>
-				<li><strong>Säästad aega ja raha:</strong> Ei pea võtma pakkumisi 5 eri lehelt – maakler teeb võrdluse sinu eest.</li>
-				<li><strong>Parem kaitse kahjujuhtumi korral:</strong> Maakler oskab lugeda lepingute "peent kirja" ja hoiatab tingimuste eest, mis võivad hüvitise saamisel takistuseks saada.</li>
-				<li><strong>Abi kahjukäsitluses:</strong> Kui õnnetus toimub, on maakler sinu liitlane suhtluses kindlustusseltsiga.</li>
-			</ol>
 
 			<hr />
+			
+			<h2>Kes ja mis on kindlustusmaakler?</h2>
+			<p>
+				<strong>Kindlustusmaakler</strong> on sõltumatu finantsvahendaja, kes ei kuulu ühegi kindlustusseltsi alla, vaid esindab kliendi (sinu) huve. Maakleri ülesanne on analüüsida erinevate kindlustusandjate pakkumisi, võrrelda lepingutingimusi ning aidata kliendil valida tema vajadustele vastav kaitse.
+			</p>
+
+			<h3>Mille poolest erineb kindlustusmaakler kindlustusagendist?</h3>
+			<ul>
+				<li><strong>Kindlustusagent:</strong> Esindab konkreetset kindlustusseltsi (nt Swedbank või ERGO) ja müüb ainult selle seltsi tooteid.</li>
+				<li><strong>Kindlustusmaakler:</strong> Esindab klienti, võrdleb turul mitme eri seltsi pakkumisi ning nõustab erapooletult.</li>
+			</ul>
+
+			<div class="info-box">
+				<h3>Miks võib otse kindlustusandjaga suhtlemine olla soodsam ja mugavam?</h3>
+				<p>
+					Kuigi maakler aitab pakkumisi võrrelda, on vahetul ja otsesel suhtlusel kindlustusandjaga (näiteks nagu <strong>If Kindlustus</strong> jpt) olulised eelised:
+				</p>
+				<ul>
+					<li><strong>Mugavad iseteenindused ja mobiiliäpid:</strong> Suurematel kindlustusseltsidel on kaasaegsed nutirakendused, kus saad kahjuteate vormistada sekunditega, pildistada vigastusi ja jälgida kahjukäsitluse käiku reaalajas.</li>
+					<li><strong>Personaalne riskihindamine ja soodsam hind:</strong> Kui sul pole aastaid kahjusid olnud, saab kindlustusandja hinnata sinu individuaalset riskiprofiili ning pakkuda otselepingu puhul personaalseid allahindlusi.</li>
+					<li><strong>Kliendiprogrammid ja koondsoodustused:</strong> Kindlustades ühes seltsis korraga nii kodu, auto kui ka reisi, rakenduvad sageli püsikliendisoodustused ja madalamad omavastutusmäärad.</li>
+					<li><strong>Otsekontakt kahjujuhtumi korral:</strong> Õnnetuse toimudes suhtled otse seltsi kahjukäsitlejaga ilma vahelülideta, mis kiirendab otsuste tegemist ja väljamakseid.</li>
+				</ul>
+			</div>
+
+			<hr />
+
 			<h2>Uued artiklid ja juhendid</h2>
 			<p>Loe meie viimaseid analüüse ja juhendeid kindlustuse valimiseks:</p>
 
@@ -83,7 +101,7 @@ const posts = (await getCollection('blog'))
 				{
 					posts.map((post) => (
 						<li class="post-card">
-							<a href={`/artiklid/${post.slug}/`}>
+							<a href={`/artiklid/${post.id}/`}>
 								<div class="post-date">
 									<FormattedDate date={post.data.pubDate} />
 								</div>
