@@ -103,7 +103,11 @@ const posts = (await getCollection('blog'))
 						<li class="post-card">
 							<a href={`/artiklid/${post.id}/`}>
 								<div class="post-date">
-									<FormattedDate date={post.data.pubDate} />
+									{post.data.updatedDate && post.data.updatedDate > post.data.pubDate ? (
+										<>Uuendatud <FormattedDate date={post.data.updatedDate} /></>
+									) : (
+										<FormattedDate date={post.data.pubDate} />
+									)}
 								</div>
 								<h3 class="post-title">{post.data.title}</h3>
 								<p>{post.data.description}</p>
