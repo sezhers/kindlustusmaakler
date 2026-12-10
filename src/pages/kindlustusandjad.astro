@@ -9,40 +9,10 @@ import { SITE_TITLE } from '../consts';
 <html lang="et">
 	<head>
 		<BaseHead 
-			title={`Kindlustusandjad Eestis - ${SITE_TITLE}`} 
-			description="Ülevaade Eestis tegutsevatest peamistest kindlustusseltsidest ja nende eripäradest." 
+			title={`Kindlustusseltsid Eestis: nimekiri ja võrdlemine - ${SITE_TITLE}`} 
+			description="Eesti kindlustusseltside nimekiri tähestiku järjekorras, mida pakkumistes võrrelda ja kuidas kontrollida kindlustusandja tegevusluba." 
 		/>
 		<style>
-			.recommended-box {
-				background: #f0f7ff;
-				border: 2px solid var(--accent);
-				border-radius: 8px;
-				padding: 1.5rem;
-				margin: 2rem 0;
-			}
-			.recommended-badge {
-				background: var(--accent);
-				color: white;
-				padding: 0.3rem 0.8rem;
-				font-size: 0.85rem;
-				font-weight: bold;
-				border-radius: 4px;
-				display: inline-block;
-				margin-bottom: 0.5rem;
-			}
-			.btn-link {
-				display: inline-block;
-				background: var(--accent);
-				color: white;
-				padding: 0.6rem 1.2rem;
-				border-radius: 4px;
-				text-decoration: none;
-				font-weight: bold;
-				margin-top: 0.8rem;
-			}
-			.btn-link:hover {
-				background: var(--accent-dark);
-			}
 			.faq-section {
 				margin-top: 3rem;
 			}
@@ -53,49 +23,97 @@ import { SITE_TITLE } from '../consts';
 				margin-bottom: 0.5rem;
 				color: var(--accent-dark);
 			}
+			.table-wrap {
+				overflow-x: auto;
+				margin-bottom: 1.5rem;
+			}
+			.table-wrap th,
+			.table-wrap td {
+				text-align: left;
+				vertical-align: top;
+				padding: 0.5rem;
+				border-bottom: 1px solid rgb(var(--gray-light));
+			}
 		</style>
 	</head>
 	<body>
 		<Header />
 		<main>
-			<h1>Kindlustusandjad Eestis</h1>
+			<h1>Kindlustusseltsid ehk kindlustusandjad Eestis</h1>
 			<p>
 				Eesti kindlustusturg on hästi reguleeritud ja siin tegutseb mitmeid usaldusväärseid kohalikke ning rahvusvahelisi kindlustusseltse. Kindlustusandja ehk kindlustusselts on ettevõte, kes võtab endale lepinguga riski ning hüvitab kahjujuhtumi korral tekitatud kahju.
 			</p>
 
-			<!-- Oma soovitus: If Kindlustus -->
-			<div class="recommended-box">
-				<span class="recommended-badge">Meie soovitus</span>
-				<h2>If Kindlustus – Täielikult digitaalne ja mugav</h2>
-				<p>
-					Meie sõltumatu hinnangu kohaselt paistab <strong>If Kindlustus</strong> silma suurepärase digitaalse kasutajakogemuse ja kiire kahjukäsitlusega.
-				</p>
-				<ul>
-					<li><strong>24/7 Klienditugi:</strong> Abi ja nõustamine on kättesaadav ööpäevaringselt.</li>
-					<li><strong>Mobiiliäpp:</strong> Äärmiselt mugav keskkond, kus saad poliise hallata, kahjudest teavitada ja fotod otse sündmuskohalt teele saata.</li>
-					<li><strong>Kiire kahjukäsitlus:</strong> Suur osa lihtsamatest kahjuteadetest saab otsuse loetud tundide jooksul.</li>
-				</ul>
-				<a href="https://www.if.ee" target="_blank" rel="noopener noreferrer" class="btn-link">
-					Külasta If Kindlustuse kodulehte &rarr;
-				</a>
+			<h2>Peamised kahjukindlustusseltsid Eestis</h2>
+			<p>Loetelu on tähestikulises järjekorras ega kujuta endast paremusjärjestust.</p>
+			<div class="table-wrap">
+				<table>
+					<thead>
+						<tr><th>Selts</th><th>Nimi Finantsinspektsiooni nimekirjas</th><th>Taust</th></tr>
+					</thead>
+					<tbody>
+						<tr><td>ERGO</td><td>ERGO Insurance SE</td><td>ERGO kontsern. Gjensidige Eesti tegevus on liidetud ERGO-ga.</td></tr>
+						<tr><td>If</td><td>If P&amp;C Insurance AS</td><td>Põhjamaade kindlustuskontsern If</td></tr>
+						<tr><td>LHV Kindlustus</td><td>AS LHV Kindlustus</td><td>LHV grupp</td></tr>
+						<tr><td>Salva</td><td>Salva Kindlustuse AS</td><td>Eesti kapitalil põhinev selts</td></tr>
+						<tr><td>Seesam</td><td>Compensa Vienna Insurance Group, ADB Eesti filiaal</td><td>Vienna Insurance Group</td></tr>
+						<tr><td>Swedbank</td><td>Swedbank P&amp;C Insurance AS</td><td>Swedbanki grupp</td></tr>
+					</tbody>
+				</table>
 			</div>
+			<p>Eestis tegutseb ka teisi kahjukindlustusandjaid ja välismaiste seltside filiaale. Täielik loetelu on <a href="https://www.fi.ee/et/kindlustus/kindlustusandjad/kindlustus-0/kindlustusandjad" target="_blank" rel="noopener noreferrer">Finantsinspektsiooni veebilehel</a>.</p>
+			<p>
+				Kui sulle on oluline mugav digiteenindus, tasub meie hinnangul muu hulgas kaaluda <a href="https://www.if.ee" target="_blank" rel="noopener noreferrer">If Kindlustust</a>. Sobivaim valik sõltub siiski sinu vajadustest, seega võrdle enne otsustamist mitme seltsi pakkumisi ja tingimusi.
+			</p>
 
-			<h2>Teised peamised kahjukindlustusandjad Eestis</h2>
-			<p>Lisaks tegutseb Eestis mitmeid teisi tuntud ja litsentseeritud seltsisid:</p>
-			<ul>
-				<li><strong>ERGO Insurance SE:</strong> Üks Baltikumi juhtivaid kindlustusseltse, mis pakub laia valikut era- ja äriklientide lahendusi.</li>
-				<li><strong>Swedbank P&C Insurance AS:</strong> Swedbanki gruppi kuuluv selts, mis on väga populaarne kodulaenu- ja liisinguklientide seas.</li>
-				<li><strong>Seesam (Compensa Tuletõrjekindlustuse AAS):</strong> Tuntud oma põhjalike varakindlustuse ja reisikindlustuse lahenduste poolest.</li>
-				<li><strong>Gjensidige (ADB Gjensidige Eesti filiaal):</strong> Norra päritoluga kindlustuskontsern, mis pakub konkurentsivõimelisi kasko- ja liikluskindlustuse hindu.</li>
-				<li><strong>Salva Kindlustuse AS:</strong> Eesti kapitalil põhinev kindlustusselts, millel on lai esinduste võrk üle terve riigi.</li>
-				<li><strong>LHV Kindlustus AS:</strong> Kiiresti kasvav kodumaine kindlustusselts, mis pakub lihtsaid ja läbipaistvaid lahendusi.</li>
-			</ul>
+			<h2>Mida pakkumistes võrrelda?</h2>
+			<div class="table-wrap">
+				<table>
+					<thead>
+						<tr><th>Kindlustus</th><th>Vaata lisaks hinnale</th></tr>
+					</thead>
+					<tbody>
+						<tr><td>Liikluskindlustus</td><td>Kaitse sisu on seadusega määratud, seega võrdle hinda, teenindust ja pakutavaid lisakaitseid.</td></tr>
+						<tr><td><a href="/artiklid/kasko-vs-liikluskindlustus/">Kaskokindlustus</a></td><td>Omavastutus, välistused, asendusauto, puksiirabi, remonditöökoja valik</td></tr>
+						<tr><td><a href="/artiklid/kodukindlustus-5-levinumat-viga/">Kodukindlustus</a></td><td>Kindlustussumma, koduse vara kaitse, vastutuskindlustus, omavastutus</td></tr>
+						<tr><td><a href="/artiklid/reisikindlustus-ja-reisitorge/">Reisikindlustus</a></td><td>Meditsiiniabi kindlustussumma, reisitõrge, pagas, sporditegevused</td></tr>
+					</tbody>
+				</table>
+			</div>
 
 			<hr />
 
 			<!-- KKK sektsioon -->
 			<section class="faq-section">
 				<h2>Korduma kippuvad küsimused kindlustusandjate kohta</h2>
+
+				<div class="faq-item">
+					<h3>Milline kindlustusselts on Eestis parim?</h3>
+					<p>
+						Kõigile ühtviisi parimat seltsi ei ole. Sobivus sõltub sellest, mida kindlustad, millised riskid on sulle olulised ja kui suurt omavastutust oled valmis kandma. Võrdle vähemalt kolme pakkumist sama kindlustussumma ja omavastutusega.
+					</p>
+				</div>
+
+				<div class="faq-item">
+					<h3>Kuidas hinnata seltsi kahjukäsitlust?</h3>
+					<p>
+						Loe tingimustest, kuidas ja mis aja jooksul tuleb kahjust teatada, milliseid tõendeid küsitakse ja mis ajaks selts otsuse teeb. Küsi ka, kas kahju saab teatada veebis või äpis. Üksikud arvustused ei pruugi anda tervikpilti.
+					</p>
+				</div>
+
+				<div class="faq-item">
+					<h3>Kas osta otse seltsist või maakleri kaudu?</h3>
+					<p>
+						Mõlemal on oma eelised. Otse ostes suhtled ainult ühe seltsiga, <a href="/kindlustusmaaklerid/">kindlustusmaakler</a> aitab võrrelda mitme seltsi pakkumisi.
+					</p>
+				</div>
+
+				<div class="faq-item">
+					<h3>Mis juhtus Gjensidigega?</h3>
+					<p>
+						ERGO kontsern omandas Gjensidige Balti äri 2026. aastal. Kehtivad lepingud jäävad senistel tingimustel jõusse, täpsemat infot saad <a href="https://ergo.ee/ergo-ja-gjensidige" target="_blank" rel="noopener noreferrer">ERGO veebilehelt</a>.
+					</p>
+				</div>
 
 				<div class="faq-item">
 					<h3>Kuidas teada, kas kindlustusandja on usaldusväärne?</h3>

@@ -26,3 +26,9 @@ Kaskokindlustus kaitseb Sinu sõidukit sõltumata sellest, kes on õnnetuses sü
 
 ## Kokkuvõte: Kumb valida?
 Liikluskindlustus peab olema alati. Kaskokindlustus on tungivalt soovitatav uuemate ja liisitud autode puhul (liisingufirmad nõuavad seda alati).
+
+## Loe ka
+
+* [Reisikindlustus: millal valida reisitõrge?](/artiklid/reisikindlustus-ja-reisitorge/)
+* [Kindlustusandjad Eestis](/kindlustusandjad/)
+* [Kindlustusmaaklerid Eestis](/kindlustusmaaklerid/)

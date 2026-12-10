@@ -5,7 +5,7 @@ import BaseHead from '../../components/BaseHead.astro';
 import Footer from '../../components/Footer.astro';
 import FormattedDate from '../../components/FormattedDate.astro';
 import Header from '../../components/Header.astro';
-import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
+import { SITE_TITLE } from '../../consts';
 
 const posts = (await getCollection('blog')).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
@@ -13,9 +13,12 @@ const posts = (await getCollection('blog')).sort(
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="et">
 	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<BaseHead
+			title={`Kindlustuse artiklid ja juhendid - ${SITE_TITLE}`}
+			description="Juhendid reisi-, kodu-, kasko-, liiklus-, elu- ja laenukindlustuse valimiseks."
+		/>
 		<style>
 			main {
 				width: 960px;
@@ -90,6 +93,7 @@ const posts = (await getCollection('blog')).sort(
 		<Header />
 		<main>
 			<section>
+				<h1>Kindlustuse artiklid ja juhendid</h1>
 				<ul>
 					{
 						posts.map((post) => (

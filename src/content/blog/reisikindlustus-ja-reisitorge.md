@@ -2,10 +2,11 @@
 title: 'Reisikindlustus: Millal valida reisitõrge ja mida panna tähele?'
 description: 'Põhjalik juhend: meditsiiniabi, reisitõrge ja pagasikindlustus. Kuidas valida õige kaitse oma järgmiseks puhkuseks?'
 pubDate: 'Jul 26 2026'
+updatedDate: 'Dec 10 2026'
 heroImage: '../../assets/reisikindlustus.png'
 ---
 
-Puhkuse või ärireisi planeerimisel on reisikindlustus viimane asi, millele soovitakse raha kulutada. Samas on tervisemured või lennugraafiku muutused välismaal ühed kalleimad ootamatused, millega retsija kokku puutuda saab.
+Puhkuse või ärireisi planeerimisel on reisikindlustus viimane asi, millele soovitakse raha kulutada. Samas on tervisemured või lennugraafiku muutused välismaal ühed kalleimad ootamatused, millega reisija kokku puutuda saab.
 
 Kuidas koostada reisikindlustuse pakett nii, et see tegelikult ka aitaks?
 
@@ -13,7 +14,7 @@ Kuidas koostada reisikindlustuse pakett nii, et see tegelikult ka aitaks?
 Välismaal haigestumine või vigastada saamine võib ilma kindlustuseta tuua kaasa kümnetesse tuhandetesse eurodesse ulatuvad arved.
 
 * **Kui suur peaks olema kattesumma?** Euroopa piires reisides vähemalt **100 000 €**, USA-s, Aasias või Austraalias vähemalt **500 000 €** või piiramatu.
-* **Euroopa ravikindlustuskaart:** Tasub meeles pidada, että see katab vaid esmaabi riiklikes haiglates. Transpordikulusid tagasi Eestisse või erahaigla arveid see ei kata!
+* **Euroopa ravikindlustuskaart:** Annab õiguse saada teises liikmesriigis riiklikus tervishoiusüsteemis meditsiiniliselt vajalikku ravi kohalikega samadel tingimustel (omaosalus võib kehtida). Erahaigla arveid ega transporti tagasi Eestisse see ei kata!
 
 ## 2. Reisitõrkekindlustus – Osta kohe piletite broneerimisel!
 Reisitõrge katab kulud, kui reisi alustamine või jätkamine osutub võimatuks (nt lennu tühistamine, haigestumine enne reisi jne).
@@ -36,3 +37,9 @@ Tavaline reisikindlustus ei kehti, kui tegeled aktiivse spordiga. Kui plaanid re
 * Matkata mägedes kõrgemal kui 2000–3000m;
 
 Veendu, et lepingule on lisatud **kõrgendatud riskiga tegevuste lisakaitse**.
+
+## Loe ka
+
+* [Kodukindlustus: 5 levinumat viga](/artiklid/kodukindlustus-5-levinumat-viga/)
+* [Kasko vs liikluskindlustus](/artiklid/kasko-vs-liikluskindlustus/)
+* [Kindlustusandjad Eestis](/kindlustusandjad/)

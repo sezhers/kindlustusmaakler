@@ -9,8 +9,8 @@ import { SITE_TITLE } from '../consts';
 <html lang="et">
 	<head>
 		<BaseHead 
-			title={`Kindlustusmaaklerid Eestis - ${SITE_TITLE}`} 
-			description="Ülevaade Eestis tegutsevatest suurematest kindlustusmaakleritest ja korduma kippuvad küsimused." 
+			title={`Kindlustusmaaklerid Eestis: tasu ja kuidas valida - ${SITE_TITLE}`} 
+			description="Mida teeb kindlustusmaakler, mille poolest erineb ta agendist, kuidas teda tasustatakse ja kuidas maaklerit valida. Ülevaade Eesti maakleritest." 
 		/>
 		<style>
 			.broker-card {
@@ -36,6 +36,17 @@ import { SITE_TITLE } from '../consts';
 				margin-bottom: 0.5rem;
 				color: var(--accent-dark);
 			}
+			.table-wrap {
+				overflow-x: auto;
+				margin-bottom: 1.5rem;
+			}
+			.table-wrap th,
+			.table-wrap td {
+				text-align: left;
+				vertical-align: top;
+				padding: 0.5rem;
+				border-bottom: 1px solid rgb(var(--gray-light));
+			}
 		</style>
 	</head>
 	<body>
@@ -45,6 +56,20 @@ import { SITE_TITLE } from '../consts';
 			<p>
 				Kindlustusmaakler on sõltumatu ekspert, kes esindab kliendi (mitte kindlustusseltsi) huve. Maakleri ülesanne on võrrelda turul olevaid pakkumisi, aidata valida sobivaim leping ning pakkuda tuge kahjujuhtumi korral.
 			</p>
+
+			<h2>Maakler, agent või otse seltsist?</h2>
+			<div class="table-wrap">
+				<table>
+					<thead>
+						<tr><th></th><th>Kindlustusmaakler</th><th>Kindlustusagent</th><th>Otse seltsist</th></tr>
+					</thead>
+					<tbody>
+						<tr><td><strong>Kelle huve esindab</strong></td><td>Kliendi</td><td>Kindlustusseltsi</td><td>Seltsi enda müük</td></tr>
+						<tr><td><strong>Pakkumised</strong></td><td>Mitme seltsi võrdlus</td><td>Selle seltsi või seltside tooted, keda agent esindab</td><td>Ühe seltsi tooted</td></tr>
+						<tr><td><strong>Millal sobib</strong></td><td>Soovid võrdlust või on riskid keerukad</td><td>Oled seltsi juba valinud ja soovid nõustamist</td><td>Tead, mida vajad, ja soovid ise vormistada</td></tr>
+					</tbody>
+				</table>
+			</div>
 
 			<h2>Eesti tuntumad ja suuremad kindlustusmaaklerid</h2>
 			<p>Eestis tegutseb mitmeid tunnustatud maaklerifirmasid, kes teenindavad nii era- kui ka ärikliente:</p>
@@ -66,14 +91,37 @@ import { SITE_TITLE } from '../consts';
 
 			<div class="broker-card">
 				<h3>Marsh / Aon / Riskpoint</h3>
-				<p>Rahvusvahelised kindlustusmaaklerid, mis tegelevad voogudega peamiselt äriklientide, spetsiifiliste tööstusriskide ning erilahenduste vahendamisega.</p>
+				<p>Rahvusvahelised kindlustusmaaklerid, mis tegelevad peamiselt äriklientide, spetsiifiliste tööstusriskide ning erilahenduste vahendamisega.</p>
 			</div>
+
+			<h2>Kuidas kindlustusmaaklerit valida?</h2>
+			<ol>
+				<li><strong>Kontrolli registrit:</strong> maakler peab olema Finantsinspektsiooni nimekirjas.</li>
+				<li><strong>Küsi, milliste seltside pakkumisi võrreldakse:</strong> kõik maaklerid ei pruugi võrrelda kogu turgu.</li>
+				<li><strong>Küsi tasu kohta:</strong> kas maksab selts, klient või mõlemad.</li>
+				<li><strong>Küsi kirjalikku soovitust:</strong> miks just see pakkumine sinu vajadustele sobib.</li>
+				<li><strong>Uuri kahjujuhtumi tuge:</strong> kas maakler aitab ka kahju käsitlemisel.</li>
+			</ol>
 
 			<hr />
 
 			<!-- KKK sektsioon -->
 			<section class="faq-section">
 				<h2>Korduma kippuvad küsimused kindlustusmaaklerite kohta</h2>
+
+				<div class="faq-item">
+					<h3>Mis on kindlustusmaakler?</h3>
+					<p>
+						Kindlustusmaakler on kindlustusvahendaja, kes tegutseb kliendi huvides: selgitab välja kindlustusvajaduse, küsib pakkumisi ja aitab lepingu sõlmida.
+					</p>
+				</div>
+
+				<div class="faq-item">
+					<h3>Kas osta maakleri kaudu või otse kindlustusseltsist?</h3>
+					<p>
+						Maaklerist on rohkem abi, kui soovid mitut pakkumist võrrelda või kindlustad ettevõtte riske. Lihtsa lepingu saab sageli mugavalt vormistada ka otse <a href="/kindlustusandjad/">kindlustusseltsis</a>. Hinna võrdlemiseks tasub küsida pakkumist mõlemalt.
+					</p>
+				</div>
 
 				<div class="faq-item">
 					<h3>Miks kasutada maaklerit selle asemel, et otse seltsist osta?</h3>
@@ -90,7 +138,7 @@ import { SITE_TITLE } from '../consts';
 				</div>
 
 				<div class="faq-item">
-					<h3>Kes vastutab, kui maakler annab valat nõu?</h3>
+					<h3>Kes vastutab, kui maakler annab valet nõu?</h3>
 					<p>
 						Kindlustusmaakleritel on seaduse järgi kohustus omada **kutsealast vastutuskindlustust**. See tähendab, et kui maakleri nõustamisvea tõttu tekib kliendile rahaline kahju, hüvitatakse see vastutuskindlustuse kaudu.
 					</p>
@@ -103,6 +151,13 @@ import { SITE_TITLE } from '../consts';
 					</p>
 				</div>
 			</section>
+
+			<h2>Loe ka</h2>
+			<ul>
+				<li><a href="/kindlustusandjad/">Kindlustusseltsid Eestis</a></li>
+				<li><a href="/artiklid/kasko-vs-liikluskindlustus/">Kasko vs liikluskindlustus</a></li>
+				<li><a href="/artiklid/reisikindlustus-ja-reisitorge/">Reisikindlustus ja reisitõrge</a></li>
+			</ul>
 		</main>
 		<Footer />
 	</body>

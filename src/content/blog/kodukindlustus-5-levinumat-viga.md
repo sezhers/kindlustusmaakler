@@ -36,3 +36,9 @@ Kaasaegsed kodukindlustuse lepingud võimaldavad laiendada vara kaitset ka **vä
 
 ---
 > **Nõuanne:** Enne lepingu allkirjastamist vaata alati üle omavastutuse määr (tavaliselt 200+ €) ja veendu, et vastutuskindlustus oleks valitud vähemalt 30 000 € väärtuses.
+
+## Loe ka
+
+* [Elukindlustus ja laenukindlustus](/artiklid/elukindlustus-ja-laenukindlustus/)
+* [Reisikindlustus: millal valida reisitõrge?](/artiklid/reisikindlustus-ja-reisitorge/)
+* [Kindlustusandjad Eestis](/kindlustusandjad/)

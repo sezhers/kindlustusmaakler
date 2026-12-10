@@ -26,14 +26,20 @@ Elukindlustus ei ole vajalik kõigile. Kui oled vallaline, sul pole laene ega ü
 ## Kuidas arvutada õiget elukindlustussummat?
 Lihtne rusikareegel elukindlustussumma määramiseks on:
 
-> **Soovitatav summaar = Olemasolevad laenud + (2 × Pere aastane sissetulek)**
+> **Soovitatav summa = Olemasolevad laenud + (2 × Pere aastane sissetulek)**
 
 Tänu sellele suudab pere leivaise kaotuse korral säilitada oma senise elustandardi ja tasuda igapäevaseid kulusid vähemalt 1–2 aasta jooksul, ilma et peaks tormakalt kodu müüma.
 
 ## Lisakaitsed, mida tasub kaaluda
-Lisaks surmakaitsel pakuvad seltsid olulisi lisakaitseid:
+Lisaks surmakaitsele pakuvad seltsid olulisi lisakaitseid:
 1. **Invaliidsuskaitse / püsiv töövõimetus:** Hüvitis makstakse välja, kui õnnetuse või haiguse tõttu ei ole võimalik enam tööl käia.
 2. **Kriitiliste haiguste kaitse:** Ühekordne toetus juhuks, kui diagnoositakse raske haigus (nt vähk, infarkt, insult), mis nõuab kallist ravi.
 
 ---
 > **Nõuanne:** Mida nooremalt ja tervislikumalt elukindlustuse lepingu sõlmid, seda madalam on sinu igakuine kindlustusmakse!
+
+## Loe ka
+
+* [Kodukindlustus: 5 levinumat viga](/artiklid/kodukindlustus-5-levinumat-viga/)
+* [Kindlustusandjad Eestis](/kindlustusandjad/)
+* [Kindlustusmaaklerid Eestis](/kindlustusmaaklerid/)
